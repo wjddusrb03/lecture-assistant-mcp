@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lecture-assistant-mcp"
+version = "0.1.0"
+description = "MCP server for lecture study assistant — YouTube transcript, Wikipedia concepts, arXiv papers. No API key needed."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = [
+    "mcp>=1.0.0",
+    "httpx>=0.27.0",
+    "youtube-transcript-api>=1.0.0",
+]
+
+[project.scripts]
+lecture-assistant-mcp = "server:main"
